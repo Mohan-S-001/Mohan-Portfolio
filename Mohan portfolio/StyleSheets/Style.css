@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    /* Base white paper */
+    background-color: #f8fafc;
+
+    /* Grid + smashed layers */
+    background-image:
+        /* vertical grid */
+        linear-gradient(to right,
+            rgba(15, 23, 42, 0.08) 1px,
+            transparent 1px),
+        /* horizontal grid */
+        linear-gradient(to bottom,
+            rgba(15, 23, 42, 0.08) 1px,
+            transparent 1px),
+        /* larger imperfect grid */
+        linear-gradient(to right,
+            rgba(15, 23, 42, 0.04) 2px,
+            transparent 2px),
+        /* wrinkle highlight */
+        radial-gradient(circle at 30% 35%,
+            rgba(0, 0, 0, 0.05),
+            transparent 45%),
+        /* wrinkle shadow */
+        radial-gradient(circle at 70% 65%,
+            rgba(0, 0, 0, 0.08),
+            transparent 50%);
+
+    background-size:
+        10px 10px,
+        /* main grid → MORE boxes */
+        10px 10px,
+        60px 60px,
+        /* broken larger grid */
+        100% 100%,
+        100% 100%;
+
+
+
+    background-attachment: fixed;
+}
+
+.about-me{
+    position: relative;
+    left: 700px;
+    top: 120px;
+    font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight:100;
+  font-style: normal;
+  font-size: 30px;
+  color: rgb(157, 153, 153);
+  width: 600px;
+}
+.Admin-Image{
+    height: 700px;
+    position: absolute;
+    left: 50px;
+}
+#one {
+    display: flex;
+    position: absolute;
+    left: 1300px;
+    top: 20px;
+}
+
+nav {
+    height: 70px;
+    display: flex;
+    background-color: #1e293b;
+color: #f8fafc;
+
+    display: sticky;
+    top: 0px;
+    width: 100%;
+}
+
+nav h1 {
+    color: white;
+    font-family: "Lavishly Yours", cursive;
+    font-weight: 700;
+    font-style: normal;
+    margin-left: 50px;
+    margin-top: -5px;
+    font-size: 50px;
+}
+
+.port-head {
+    align-items: center;
+}
+
+h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 1.875rem;
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+h4 {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+h5 {
+    font-size: 1.125rem;
+    font-weight: 500;
+}
+
+h6 {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.my-name{
+    font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight:100;
+  font-style: normal;
+  font-size: 40px;
+  color: rgb(245, 108, 108);
+  width: 600px;
+  position: relative;
+  left: 550px;
+  top: 130px;
+}
+.projects img{
+    height: 1000px;
+    position: relative;
+    left: 700px;
+    top: 100px;
+}
+.proj-title{
+    font-family: "Playwrite NZ Basic", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(136, 87, 87);
+  position: absolute;
+  top: 730px;
+  left: 1000px;
+  text-shadow:20px;
+}
+
+#typing{
+    font-family: "Caveat", cursive;
+    font-size: 50px;
+    margin -top: 100px;
+}

@@ -1,0 +1,72 @@
+<div class="hero">
+  <div class="text">
+    <h1 class="name">Mohan</h1>
+    <span class="arrow">
+      <svg width="220" height="120" viewBox="0 0 220 120">
+        <defs>
+          <filter id="handWobble">
+            <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/>
+            <feDisplacementMap in="SourceGraphic" scale="1.8"/>
+          </filter>
+        </defs>
+
+        <path
+          d="M10 90
+             C60 60, 110 110, 160 70
+             S200 40, 205 55
+             L190 45
+             M205 55
+             L190 65"
+          fill="none"
+          stroke="#d62828"
+          stroke-width="4.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          filter="url(#handWobble)"
+          class="draw"
+        />
+      </svg>
+    </span>
+  </div>
+
+  <div class="photo">
+    <img src="your-photo.jpg" alt="Mohan">
+  </div>
+</div>
+<style>.hero {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.name {
+  font-size: 3rem;
+  font-weight: 700;
+  position: relative;
+}
+
+.arrow {
+  display: block;
+  margin-top: 10px;
+}
+
+.photo img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* drawing effect */
+.draw {
+  stroke-dasharray: 500;
+  stroke-dashoffset: 500;
+  animation: drawArrow 2s ease-out forwards;
+}
+
+@keyframes drawArrow {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+</style>
